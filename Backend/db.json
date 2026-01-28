@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "1769497484630",
+      "fullname": "Shresth Rajput",
+      "email": "rajshresth2@gmail.com",
+      "password": "shresth123",
+      "createdAt": "1/27/2026, 12:34:44 PM"
+    },
+    {
+      "id": 1769582725563,
+      "fullname": "Chombu Singh",
+      "email": "chombu@gmail.com",
+      "password": "chombu123",
+      "createdAt": "1/28/2026, 12:15:25 PM"
+    }
+  ]
+}
